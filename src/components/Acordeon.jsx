@@ -4570,7 +4570,54 @@ const Acordeon = () => {
                                 >
                                   EVALUACION JURIDICA
                                 </a>
-                                
+                                <a
+                                  href="https://apiwebtm.com/uploads/Comunicacin_Externa_3_Solicitud_de_Subsanacion_1_da320af8b7.pdf"
+                                  className="list-group-item list-group-item-action"
+                                  target="_blank"
+                                  rel="noreferrer"
+                                >
+                                 Comunicación   solicitud  de  subsanación
+                                </a>
+                                <a
+                                  href="https://apiwebtm.com/uploads/Respuesta_Subsanacion_Troya_Tempo_1_2308671257.pdf"
+                                  className="list-group-item list-group-item-action"
+                                  target="_blank"
+                                  rel="noreferrer"
+                                >
+                                 Respuestas de subsanación
+                                </a>
+                                <a
+                                  href="https://apiwebtm.com/uploads/VF_INFORME_DE_EVALUACION_DEFINITIVO_TM_LC_004_2026_23_Nov2026_1_84ed1fd359.pdf"
+                                  className="list-group-item list-group-item-action"
+                                  target="_blank"
+                                  rel="noreferrer"
+                                >
+                                 Informe  evaluación  definitivo
+                                </a>
+                                <a
+                                  href="https://apiwebtm.com/uploads/VF_INFORME_DE_EVALUACION_TECNICA_DEFINITIVO_TM_LC_004_2026_23_Nov2026_2_1_d842845139.pdf"
+                                  className="list-group-item list-group-item-action"
+                                  target="_blank"
+                                  rel="noreferrer"
+                                >
+                                 Informe evaluación técnica
+                                </a>
+                                <a
+                                  href="https://apiwebtm.com/uploads/Respuesta_Subsanacion_Troya_Tempo_1_203115760e.pdf"
+                                  className="list-group-item list-group-item-action"
+                                  target="_blank"
+                                  rel="noreferrer"
+                                >
+                                 Resolución adjudicación
+                                </a>
+                                 <a
+                                  href="https://apiwebtm.com/uploads/CONTRATO_TM_LC_004_2026_TROYA_20261123171629187436_3_1_51dfa33606.pdf"
+                                  className="list-group-item list-group-item-action"
+                                  target="_blank"
+                                  rel="noreferrer"
+                                >
+                                 contrato
+                                </a>
 
                               </div>
                             </div>
