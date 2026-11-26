@@ -10659,6 +10659,14 @@ const Acordeon = () => {
                               rel="noreferrer"
                             >
                             Informe PQRSDF - Segundo Trimestre 2026
+                            </a> 
+                            <a
+                              href="https://apiwebtm.com/uploads/3er_Informe_de_gestion_PQRSDF_JULIO_SEPTIEMBRE_2026_1_7218eb5485.pdf"
+                              className="list-group-item list-group-item-action "
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                            Informe PQRSDF - Tercer Trimestre 2026
                             </a>
                           </div>
                         </li>
@@ -11444,6 +11452,15 @@ const Acordeon = () => {
                       >
                       2da medición de satisfacción - 2026
                       </a>
+                      <a
+                        href="https://apiwebtm.com/uploads/3ra_Medicion_de_Satisfaccion_2026_Transmetro_pptx_compressed_1_d567b162ef.pdf"
+                        className="list-group-item list-group-item-action "
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                      3ra Medición de satisfacción - 2026
+                      </a>
+
 
                     </div>
                   </li>

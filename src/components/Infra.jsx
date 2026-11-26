@@ -867,7 +867,7 @@ const Infra = () => {
                         U-30 <span>Universidades</span>
                       </a>
                     </li>
-                    <li>
+                    {/* <li>
                       <a
                         href="/sistema/rutas_alimentadoras/gran-malecon/#rutas"
                         role="button"
@@ -875,8 +875,8 @@ const Infra = () => {
                       >
                         <span>Gran Malecón</span>
                       </a>
-                    </li>
-                    <li>
+                    </li> */}
+                    {/* <li>
                       <a
                         href="/sistema/rutas_alimentadoras/ruta-navidena/#rutas"
                         role="button"
@@ -884,7 +884,7 @@ const Infra = () => {
                       >
                         <span> Ruta Navideña </span>
                       </a>
-                    </li>
+                    </li> */}
                     <li>
                       <a
                         href="/sistema/rutas_alimentadoras/ruta-chevere/#rutas"
