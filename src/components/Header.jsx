@@ -63,21 +63,21 @@ const Header = () => {
             </div>
           </div>
 {/* QUITAR EL BANNER DE SUPERMETRO  */}
-            <div className="carousel-item  " data-bs-interval="2000">
+            {/* <div className="carousel-item  " data-bs-interval="2000">
             <img
               src="https://apiwebtm.com/uploads/Banner_para_pagina_web_Al_supermetro_en_transmetro_1_3199991382.png"
               className="w-100 img-fluid"
               alt="..."
             />
             <div className="carousel-caption  d-block">
-               {/* <a
+               <a
                     href="ciudadano/#preguntas-frecuentes">
                 <h2 className="mb-3">Lo que debes saber sobre la migración de información para ingresar al Sistema.
                 </h2>
-                </a> */}
-              {/* <div className="linea-coloresHeader" /> */}
+                </a>
+              <div className="linea-coloresHeader" />
             </div>
-          </div>
+          </div> */}
 
 
           {/* <div className="carousel-item  " data-bs-interval="5000">
