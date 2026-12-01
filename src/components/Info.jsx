@@ -194,7 +194,7 @@ const Info = () => {
                 <div className="card-body usu-movilizados ">
                   <h2 className="card-text ">Usuarios Movilizados</h2>
                   <p className="card-text">
-                    Desde el 10 de julio de 2010 hasta <br />30  de septiembre de 2026
+                    Desde el 10 de julio de 2010 hasta <br />31 de octubre de 2026
                     <button
                       type="button"
                       className="btn text-white "
@@ -212,7 +212,7 @@ const Info = () => {
                     src="https://apiwebtm.com/uploads/bus_movilizados_836a10bb99.png"
                     alt="Bus Transmetro"
                   />
-                  <h1 className="card-title fw-bold">454.189.798</h1>
+                  <h1 className="card-title fw-bold">455.298.677</h1>
                   <div className="linea-colores-movi" />
                 </div>
               </div>
@@ -289,6 +289,10 @@ const Info = () => {
                    <tr>
                     <td>SEPTIEMBRE 2026</td>
                     <td>1.677.796</td>
+                  </tr>
+                  <tr>
+                    <td>OCTUBRE 2026</td>
+                    <td>1.629.909</td>
                   </tr>
 
 
