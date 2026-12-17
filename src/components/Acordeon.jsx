@@ -7309,7 +7309,7 @@ const Acordeon = () => {
                                     target="_blank"
                                     rel="noreferrer"
                                   >
-                                  Presentación de la audiencia pública sectorial – Eje Ciudad Dinámica.pdf
+                                  Presentación de la audiencia pública sectorial – Eje Ciudad Dinámica
                                   </a>
                                   <a
                                     href="https://apiwebtm.com/uploads/INFORME_DE_RENDICION_2025_1_1148fa9c8d.pdf"
@@ -11345,7 +11345,7 @@ const Acordeon = () => {
                                     target="_blank"
                                     rel="noreferrer"
                                   >
-                                  Presentación de la audiencia pública sectorial – Eje Ciudad Dinámica.pdf
+                                  Presentación de la audiencia pública sectorial – Eje Ciudad Dinámica
                                   </a>
                                   <a
                                     href="https://apiwebtm.com/uploads/INFORME_DE_RENDICION_2025_1_1148fa9c8d.pdf"
