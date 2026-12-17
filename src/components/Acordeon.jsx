@@ -7251,6 +7251,86 @@ const Acordeon = () => {
                                   </a>
                                 </div>
                               </li>
+                              <li className="list-group-item list-group-item-action ">
+                                2025
+                                <div className="list-group">
+
+                                  <a
+                                    href="https://apiwebtm.com/uploads/Estrategia_de_Rendicion_de_Cuentas_Vigencia_2025_01afaad590.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Estrategia de Rendición de Cuentas – Vigencia 2025
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_1_1_e3dfe2404a.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 01 – Activación del Comité y solicitud de insumos.
+                                  </a>
+                                    <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_2_1_580e8225a4.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 02 – Consolidación y priorización de contenidos.
+                                  </a>
+                                    <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_3_1_c1ef5f54db.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 03 – Validación de cifras y aprobación de contenidos.
+                                  </a>
+                                    <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_4_1_9058f720b0.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 04 – Participación en la audiencia pública sectorial.
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_5_1_311d1ae07f.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 05 – Evaluación del proceso y aprobación del informe.
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/Presentacion_de_la_audiencia_publica_sectorial_Eje_Ciudad_Dinamica_ab70ea60f7.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                  Presentación de la audiencia pública sectorial – Eje Ciudad Dinámica.pdf
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/INFORME_DE_RENDICION_2025_1_1148fa9c8d.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Informe de Rendición de Cuentas – Vigencia 2025.
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/RESOLUCION_206_DE_2025_COMITE_DE_RENDICION_DE_CUENTAS_13ea333251.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Resolución 206 de 2025 - Comité de Rendición de Cuentas
+                                  </a>
+                                  
+
+                                </div>
+                              </li>
                             </div>
                           </div>
                         </div>
@@ -11178,7 +11258,7 @@ const Acordeon = () => {
                       >
                         <div className="accordion-body">
                           <div className="list-group">
-                            <a
+                            {/* <a
                               href="https://apiwebtm.com/uploads/ESTRATEGIA_DE_RENDICION_DE_CUENTAS_2025_342e7def43.pdf"
                               className="list-group-item list-group-item-action "
                               target="_blank"
@@ -11186,15 +11266,15 @@ const Acordeon = () => {
                             >
                               
                               Estrategia De Rendición De Cuentas 2025
-                            </a>
-                             <a
+                            </a> */}
+                             {/* <a
                               href="https://apiwebtm.com/uploads/COMITE_DE_RENDICION_DE_CUENTAS_c33a55daf5.pdf"
                               className="list-group-item list-group-item-action "
                               target="_blank"
                               rel="noreferrer"
                             >
                               Comité De Rendición De Cuentas
-                            </a>
+                            </a> */}
                              <a
                               href="https://apiwebtm.com/uploads/estrategia_comunicacion_rendicion_cuentas_a2f9421831.pdf"
                               className="list-group-item list-group-item-action "
@@ -11203,14 +11283,86 @@ const Acordeon = () => {
                             >
                               Estrategia De Comunicación De Rendición De Cuentas
                             </a>
-                            <a
+                            {/* <a
                               href="https://apiwebtm.com/uploads/Informe_de_Gestion_Transmetro_2025_1_1_c94a9d5c42.pdf"
                               className="list-group-item list-group-item-action "
                               target="_blank"
                               rel="noreferrer"
                             >
                               Informe de Gestión Tranmsetro 2025
-                            </a>
+                            </a> */}
+                            <a
+                                    href="https://apiwebtm.com/uploads/Estrategia_de_Rendicion_de_Cuentas_Vigencia_2025_01afaad590.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Estrategia de Rendición de Cuentas – Vigencia 2025
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_1_1_e3dfe2404a.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 01 – Activación del Comité y solicitud de insumos.
+                                  </a>
+                                    <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_2_1_580e8225a4.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 02 – Consolidación y priorización de contenidos.
+                                  </a>
+                                    <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_3_1_c1ef5f54db.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 03 – Validación de cifras y aprobación de contenidos.
+                                  </a>
+                                    <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_4_1_9058f720b0.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 04 – Participación en la audiencia pública sectorial.
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/ACTA_No_5_1_311d1ae07f.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Acta No. 05 – Evaluación del proceso y aprobación del informe.
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/Presentacion_de_la_audiencia_publica_sectorial_Eje_Ciudad_Dinamica_ab70ea60f7.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                  Presentación de la audiencia pública sectorial – Eje Ciudad Dinámica.pdf
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/INFORME_DE_RENDICION_2025_1_1148fa9c8d.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Informe de Rendición de Cuentas – Vigencia 2025.
+                                  </a>
+                                  <a
+                                    href="https://apiwebtm.com/uploads/RESOLUCION_206_DE_2025_COMITE_DE_RENDICION_DE_CUENTAS_13ea333251.pdf"
+                                    className="list-group-item list-group-item-action "
+                                    target="_blank"
+                                    rel="noreferrer"
+                                  >
+                                   Resolución 206 de 2025 - Comité de Rendición de Cuentas
+                                  </a>
 
                             
                           </div>
