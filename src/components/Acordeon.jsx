@@ -7125,7 +7125,7 @@ const Acordeon = () => {
                                 target="_blank"
                                 rel="noreferrer"
                               >
-                                2016
+                                Rendición de Cuentas – Vigencia 2016
                               </a>
                               <a
                                 href="https://apiwebtm.com/uploads/Rendicion_de_cuenta_2017_142d137573.rar"
@@ -7133,7 +7133,7 @@ const Acordeon = () => {
                                 target="_blank"
                                 rel="noreferrer"
                               >
-                                2017
+                                Rendición de Cuentas – Vigencia 2017
                               </a>
                               <a
                                 href="https://apiwebtm.com/uploads/Rendicion_de_cuenta_2018_856dffcb26.rar"
@@ -7141,7 +7141,7 @@ const Acordeon = () => {
                                 target="_blank"
                                 rel="noreferrer"
                               >
-                                2018
+                                Rendición de Cuentas – Vigencia 2018
                               </a>
                               <a
                                 href="https://apiwebtm.com/uploads/Rendicion_de_cuenta_21_84f4aadfa7.rar"
@@ -7149,7 +7149,7 @@ const Acordeon = () => {
                                 target="_blank"
                                 rel="noreferrer"
                               >
-                                2021
+                                Rendición de Cuentas – Vigencia 2021
                               </a>
                               <a
                                 href="https://apiwebtm.com/uploads/Redincion_de_cuenta_2022_463a33ad75.rar"
@@ -7157,10 +7157,10 @@ const Acordeon = () => {
                                 target="_blank"
                                 rel="noreferrer"
                               >
-                                2022
+                                Rendición de Cuentas – Vigencia 2022
                               </a>
                               <li className="list-group-item list-group-item-action ">
-                                2020 - 2023
+                                Rendición de Cuentas – Vigencia  2020 - 2023
                                 <div className="list-group">
                                   <a
                                     href="https://apiwebtm.com/uploads/Alcaldia_balance_de_resultados_2020_2023_06d5966c7c.pdf"
@@ -7200,7 +7200,7 @@ const Acordeon = () => {
                                 </div>
                               </li>
                               <li className="list-group-item list-group-item-action ">
-                                2024
+                                Rendición de Cuentas – Vigencia 2024
                                 <div className="list-group">
                                   <a
                                     href="https://barranquilla.gov.co/transparencia/participa/rendicion-de-cuentas"
@@ -7252,7 +7252,7 @@ const Acordeon = () => {
                                 </div>
                               </li>
                               <li className="list-group-item list-group-item-action ">
-                                2025
+                                Rendición de Cuentas – Vigencia 2025
                                 <div className="list-group">
 
                                   <a
