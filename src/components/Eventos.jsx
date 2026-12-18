@@ -85,6 +85,10 @@ const Eventos = () => {
             setStart('2026-11-01');
           setLimit('2026-11-30');
           }
+           if (fch === '12') {
+              setStart('2026-12-01');
+              setLimit('2026-12-31');
+          }
           // 2025
       //  if (fch === '1') {
       //  setStart('2025-01-01');
@@ -229,6 +233,7 @@ const Eventos = () => {
            <option value="9">Septiembre</option>
            <option value="10">Octubre</option>
             <option value="11">Noviembre</option>
+             <option value="12">Diciembre</option>
           {/*
           <option value="3">Marzo</option>
           <option value="4">Abril</option>
